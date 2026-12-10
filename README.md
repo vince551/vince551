@@ -97,7 +97,13 @@ I choose tools according to each project's needs and continue expanding my skill
 
 </div>
 
-GitHub awards profile achievements automatically for qualifying activity. The graphic above links to my official achievements page; it is not a substitute for earned GitHub badges.
+**Currently earned GitHub achievements:**
+
+- **Pull Shark ×3** — earned three times.
+- **YOLO** — earned.
+- **Quickdraw** — earned.
+
+These are the achievements visible on my GitHub profile. [View my official achievements page](https://github.com/vince551?tab=achievements) for the live record.
 
 ## Developer milestones
 
