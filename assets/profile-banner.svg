@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Vincent Odhiambo — Full-stack developer and product builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071B2C"/><stop offset=".55" stop-color="#0B3045"/><stop offset="1" stop-color="#0E7490"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#38BDF8" stop-opacity=".22"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+    <style>
+      text{font-family:Consolas,"Courier New",monospace}
+      .muted{fill:#94A3B8}.cyan{fill:#38BDF8}.teal{fill:#00C2A8}
+      .code{font-size:15px;fill:#7DD3FC;opacity:.55}
+      .title{font-size:62px;font-weight:700;fill:#E2E8F0;letter-spacing:1px}
+      .sub{font-size:21px;fill:#38BDF8;letter-spacing:3px}
+      .cursor{animation:blink 1s steps(2,start) infinite}
+      .float{animation:drift 8s ease-in-out infinite}
+      .scan{animation:scan 7s linear infinite}
+      @keyframes blink{to{opacity:0}}
+      @keyframes drift{50%{transform:translateY(-9px)}}
+      @keyframes scan{from{transform:translateY(-310px)}to{transform:translateY(310px)}}
+      @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="920" cy="120" r="330" fill="url(#glow)"/>
+  <g stroke="#38BDF8" stroke-opacity=".16" fill="none">
+    <path d="M0 54H220l28 28h160M0 248h180l32-32h140M1200 60h-190l-32 32H850M1200 240h-160l-28-28H900"/>
+    <path d="M70 0v44l24 24h80M1100 0v44l-24 24h-80M70 300v-38l24-24h80M1100 300v-38l-24-24h-80"/>
+    <circle cx="408" cy="82" r="4" fill="#00C2A8"/><circle cx="850" cy="92" r="4" fill="#F5B942"/><circle cx="352" cy="216" r="4" fill="#38BDF8"/>
+  </g>
+  <g class="code">
+    <text x="48" y="112">const vision = "build useful things";</text>
+    <text x="48" y="137">while (learning) { create(); }</text>
+    <text x="890" y="188">git commit -m "keep building"</text>
+    <text x="890" y="213">status: shipping ideas</text>
+  </g>
+  <g class="float">
+    <rect x="260" y="48" width="680" height="205" rx="15" fill="#071B2C" fill-opacity=".72" stroke="#38BDF8" stroke-opacity=".45"/>
+    <rect x="260" y="48" width="680" height="35" rx="15" fill="#0B2538"/>
+    <circle cx="283" cy="65" r="5" fill="#F5B942"/><circle cx="302" cy="65" r="5" fill="#00C2A8"/><circle cx="321" cy="65" r="5" fill="#38BDF8"/>
+    <text x="344" y="70" font-size="12" class="muted">vince@developer: ~/profile</text>
+    <text x="600" y="145" text-anchor="middle" class="title">VINCENT ODHIAMBO</text>
+    <text x="600" y="184" text-anchor="middle" class="sub">FULL-STACK DEVELOPER  ·  PRODUCT BUILDER</text>
+    <text x="600" y="220" text-anchor="middle" font-size="14" class="teal">$ turning ideas into practical software<tspan class="cursor">_</tspan></text>
+  </g>
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#38BDF8" opacity=".28" filter="url(#soft)"/>
+  <path d="M18 276H1182" stroke="#38BDF8" stroke-opacity=".35"/>
+  <text x="32" y="290" font-size="10" class="muted">BUILD · LEARN · CREATE · IMPROVE</text>
+  <text x="1168" y="290" text-anchor="end" font-size="10" class="muted">KENYA / EAT</text>
+</svg>
