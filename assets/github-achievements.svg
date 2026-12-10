@@ -1,18 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
-<title id="title">GitHub achievements</title>
-<desc id="desc">A navy, teal, sky blue and gold panel linking to the GitHub profile achievements page.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Vince's earned GitHub achievements</title>
+<desc id="desc">Three achievements shown from the supplied GitHub profile screenshot: Pull Shark, earned three times, YOLO and Quickdraw.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071B2C"/><stop offset="1" stop-color="#0E3548"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5B942"/><stop offset="1" stop-color="#E99A2D"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071B2C"/><stop offset="1" stop-color="#0B3042"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5B942"/><stop offset="1" stop-color="#D99025"/></linearGradient>
+  <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#00C2A8"/></linearGradient>
 </defs>
-<rect x="2" y="2" width="996" height="186" rx="20" fill="url(#bg)" stroke="#164E63" stroke-width="3"/>
-<circle cx="100" cy="95" r="54" fill="#0E7490" opacity=".24"/>
-<path d="M77 52h46v15c0 20-9 33-23 40-14-7-23-20-23-40V52z" fill="url(#gold)"/>
-<path d="M77 63H58v10c0 17 9 26 25 28M123 63h19v10c0 17-9 26-25 28" fill="none" stroke="#F5B942" stroke-width="8" stroke-linecap="round"/>
-<path d="M100 108v18m-18 10h36m-30-10h24" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round"/>
-<path d="m100 65 5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#071B2C"/>
-<text x="190" y="78" fill="#38BDF8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4">GITHUB PROFILE</text>
-<text x="190" y="119" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Achievements & milestones</text>
-<text x="190" y="151" fill="#9AB3C2" font-family="Arial,Helvetica,sans-serif" font-size="17">View earned GitHub achievements on my profile</text>
-<path d="M915 86h28m-11-11 11 11-11 11" fill="none" stroke="#00C2A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2" y="2" width="1196" height="326" rx="22" fill="url(#bg)" stroke="#164E63" stroke-width="3"/>
+<text x="40" y="48" fill="#38BDF8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="4">VERIFIED FROM MY GITHUB PROFILE</text>
+<text x="40" y="83" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700">Earned achievements</text>
+<!-- Pull Shark -->
+<rect x="35" y="108" width="355" height="184" rx="17" fill="#0A2233" stroke="#236078" stroke-width="2"/>
+<circle cx="212" cy="178" r="47" fill="#164E63"/>
+<circle cx="212" cy="178" r="37" fill="#D9E2E8" stroke="#F5F7FA" stroke-width="4"/>
+<path d="M190 182c8-21 31-28 46-12-10 0-15 5-17 11 10 0 15 5 17 12-16 9-34 3-46-11z" fill="#8295A3"/>
+<path d="M198 166l-4-12 14 8m15 31 8 9" fill="none" stroke="#F5F7FA" stroke-width="4" stroke-linecap="round"/>
+<text x="212" y="253" text-anchor="middle" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Pull Shark</text>
+<rect x="174" y="263" width="76" height="22" rx="11" fill="#164E63"/>
+<text x="212" y="279" text-anchor="middle" fill="#7DD3FC" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">×3</text>
+<!-- YOLO -->
+<rect x="422" y="108" width="355" height="184" rx="17" fill="#0A2233" stroke="#236078" stroke-width="2"/>
+<circle cx="599" cy="178" r="47" fill="#164E63"/>
+<circle cx="599" cy="178" r="37" fill="#E9A7D9" stroke="#F5F7FA" stroke-width="4"/>
+<path d="M575 164h48v29h-48z" rx="7" fill="#F7E9F4"/>
+<text x="599" y="183" text-anchor="middle" fill="#A64D9A" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="900">YOLO</text>
+<text x="599" y="253" text-anchor="middle" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">YOLO</text>
+<text x="599" y="278" text-anchor="middle" fill="#9AB3C2" font-family="Arial,Helvetica,sans-serif" font-size="14">Earned</text>
+<!-- Quickdraw -->
+<rect x="809" y="108" width="355" height="184" rx="17" fill="#0A2233" stroke="#236078" stroke-width="2"/>
+<circle cx="986" cy="178" r="47" fill="#164E63"/>
+<circle cx="986" cy="178" r="37" fill="#F5B942" stroke="#F5F7FA" stroke-width="4"/>
+<path d="M964 186c0-21 12-32 27-32 16 0 25 12 25 27-4 14-15 22-29 22-12 0-20-6-23-17z" fill="#D97735"/>
+<circle cx="978" cy="176" r="4" fill="#071B2C"/><circle cx="997" cy="176" r="4" fill="#071B2C"/>
+<path d="M978 190q9 8 19 0" fill="none" stroke="#071B2C" stroke-width="4" stroke-linecap="round"/>
+<path d="M972 155l-8-9m38 8 8-9" stroke="#F5F7FA" stroke-width="4" stroke-linecap="round"/>
+<text x="986" y="253" text-anchor="middle" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Quickdraw</text>
+<text x="986" y="278" text-anchor="middle" fill="#9AB3C2" font-family="Arial,Helvetica,sans-serif" font-size="14">Earned</text>
 </svg>
