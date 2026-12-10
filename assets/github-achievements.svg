@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+<title id="title">GitHub achievements</title>
+<desc id="desc">A navy, teal, sky blue and gold panel linking to the GitHub profile achievements page.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071B2C"/><stop offset="1" stop-color="#0E3548"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5B942"/><stop offset="1" stop-color="#E99A2D"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="996" height="186" rx="20" fill="url(#bg)" stroke="#164E63" stroke-width="3"/>
+<circle cx="100" cy="95" r="54" fill="#0E7490" opacity=".24"/>
+<path d="M77 52h46v15c0 20-9 33-23 40-14-7-23-20-23-40V52z" fill="url(#gold)"/>
+<path d="M77 63H58v10c0 17 9 26 25 28M123 63h19v10c0 17-9 26-25 28" fill="none" stroke="#F5B942" stroke-width="8" stroke-linecap="round"/>
+<path d="M100 108v18m-18 10h36m-30-10h24" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round"/>
+<path d="m100 65 5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#071B2C"/>
+<text x="190" y="78" fill="#38BDF8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="4">GITHUB PROFILE</text>
+<text x="190" y="119" fill="#E2E8F0" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Achievements & milestones</text>
+<text x="190" y="151" fill="#9AB3C2" font-family="Arial,Helvetica,sans-serif" font-size="17">View earned GitHub achievements on my profile</text>
+<path d="M915 86h28m-11-11 11 11-11 11" fill="none" stroke="#00C2A8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
