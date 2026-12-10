@@ -4,7 +4,7 @@
 
 # VINCENT ODHIAMBO
 
-### Web Developer · Product Builder · Kenya 🇰🇪
+### Full-Stack Developer · Product Builder · Kenya 🇰🇪
 
 **I turn ideas into responsive interfaces, practical platforms and real-world software.**
 
@@ -20,27 +20,54 @@
 
 I'm **Vincent Odhiambo**, a developer and technology enthusiast interested in building software that solves practical problems.
 
-I work across web development, user interface design and product development. I enjoy taking an idea from its first sketch through implementation, testing and deployment.
+I work across frontend and backend development, database design, user interface engineering and product development. I enjoy taking an idea from its first sketch through implementation, testing and deployment.
 
-My interests include **education technology, youth leadership, architecture, creative technology and game development**.
+My interests include **SaaS products, education technology, youth leadership, architecture and creative technology**.
 
 > Build with purpose. Design with care. Keep learning.
 
 ## What I build
 
-- **Web applications:** responsive websites, dashboards, portals and progressive web apps.
-- **Product development:** turning concepts into usable platforms and workflows.
-- **Frontend engineering:** accessible interfaces, responsive layouts and thoughtful interactions.
-- **Backend integration:** authentication, databases and application services.
-- **Creative technology:** animation, interactive experiences and experiments with 3D on the web.
+- **Full-stack web applications:** responsive websites, dashboards, portals and progressive web apps.
+- **SaaS products:** multi-tenant platforms, organization workspaces and subscription-based applications.
+- **Frontend engineering:** responsive interfaces, reusable components and thoughtful interactions.
+- **Backend engineering:** APIs, authentication, authorization and database-backed application services.
+- **Database development:** relational data modelling, SQL queries and application data management.
+- **Technology experiments:** Android development, Linux environments and interactive digital experiences.
 
-## Technology & tools
+## Programming languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,threejs,nodejs,python,firebase,supabase,git,github,linux,vscode,figma,vercel" alt="Technologies and tools"/>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,sql,java,c,bash,php" alt="Programming and web languages"/>
 
 </div>
+
+- **JavaScript** — used across frontend and backend web projects.
+- **TypeScript** — used in Nexora's React frontend and Express API.
+- **HTML5 & CSS3** — web structure, styling and responsive interfaces.
+- **SQL** — relational database work with PostgreSQL.
+- **Java** — Android development exploration and project setup.
+- **C** — programming study and learning projects.
+- **Bash / Shell** — Linux and Termux command-line workflows.
+- **PHP** — Laravel ecosystem exposure through Mctaba's backend migration work.
+
+*My strongest demonstrated day-to-day experience is in JavaScript, TypeScript, HTML, CSS and SQL. Java, C, Bash and PHP reflect learning, project work or framework exposure at different levels.*
+
+## Frameworks, platforms & tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,vite,tailwind,postgres,prisma,firebase,supabase,laravel,git,github,linux,android,vscode,figma,vercel" alt="Frameworks, platforms and development tools"/>
+
+</div>
+
+- **Frontend:** React, Vite and Tailwind CSS.
+- **Backend:** Node.js and Express.js.
+- **Databases & data services:** PostgreSQL, Prisma, Firebase and Supabase.
+- **Other frameworks and platforms:** Laravel, Android and Linux.
+- **Version control & deployment:** Git, GitHub, Vercel and Render.
+- **Design & development tools:** VS Code and Figma.
 
 I choose tools according to each project's needs and continue expanding my skills through hands-on building.
 
@@ -48,13 +75,14 @@ I choose tools according to each project's needs and continue expanding my skill
 
 | Project | Overview |
 |---|---|
-| [AMG Library](https://github.com/vince551/AMG) | A library management and learning platform, with member services, book circulation and library operations. |
+| [AMG Library](https://github.com/vince551/library) | A library management and learning platform, with member services, book circulation and library operations. |
 | [Sauti Yetu — NCCeAS](https://github.com/vince551/NCCeAS) | Nairobi City County Children’s e-Assembly frontend demonstration, designed to support children's participation in county-level assembly processes. |
 | [Kenya Children Assembly (KCA)](https://github.com/vince551/KCA) | A national children’s assembly project focused on children's participation, rights and representation. |
 | [StudyMate AI](https://github.com/vince551/StudyMate-AI) | An AI-assisted study companion concept for learning support, revision and study productivity. |
-| [Mctaba](https://github.com/vince551/MCTaba) | A multi-tenant library management SaaS platform. Laravel/PostgreSQL migration and production cutover are in progress. |
-| [Nexora](https://github.com/vince551/Nexora) | A multi-tenant workforce and employee management platform foundation. |
-| [Pitch Kings](https://github.com/vince551/Pitch-kings) | A football tournament management project with team and competition workflows. |
+| [Mctaba](https://github.com/vince551/MCTaba) | A multi-tenant library management SaaS platform. |
+| [Nexora](https://github.com/vince551/Nexora) | A multi-tenant workforce and employee management platform built with React, TypeScript, Node.js, Express and PostgreSQL. |
+| [Frost OS 26](https://github.com/vince551/Frost-os-26) | An Android customization project exploring a native mobile experience. |
+| [VINCE OS 26](https://github.com/vince551/Frost-OS-AOSP) | An early AOSP-based Android operating-system project. |
 | [Portfolio](https://github.com/vince551/portfolio) | My personal portfolio and interactive web development work. |
 
 *Some projects are works in progress. Demonstrations and sample data should not be mistaken for live production services.*
@@ -96,10 +124,11 @@ I choose tools according to each project's needs and continue expanding my skill
 
 ## Currently learning & exploring
 
-- Building maintainable full-stack applications.
-- Improving application architecture, security and performance.
+- Building maintainable full-stack applications and SaaS architecture.
+- Improving API design, application security and database performance.
+- Deepening Java, C and Android development knowledge.
 - Linux, networking and responsible cybersecurity.
-- Interactive web graphics and game development.
+- Interactive web graphics and creative technology.
 - Applying technology to education and community projects.
 
 ## Beyond the screen
