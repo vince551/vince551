@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=VINCENT%20ODHIAMBO&fontSize=54&fontAlignY=35&desc=WEB%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descAlignY=58&descSize=16&animation=fadeIn&color=0:071B2C,50:0E7490,100:38BDF8" width="100%" alt="Vincent Odhiambo developer banner"/>
+<img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/profile-banner.svg" width="100%" alt="Vincent Odhiambo — animated developer terminal banner"/>
 
 # VINCENT ODHIAMBO
 
@@ -9,7 +9,7 @@
 **I turn ideas into responsive interfaces, practical platforms and real-world software.**
 
 <a href="https://github.com/vince551"><img src="https://img.shields.io/badge/GitHub-vince551-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://vince.freepage.cc"><img src="https://img.shields.io/badge/Portfolio-Visit-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portfolio-sage-ten-22.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.instagram.com/vincey.dev/"><img src="https://img.shields.io/badge/Instagram-@vincey.dev-00C2A8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
@@ -40,6 +40,8 @@ My interests include **SaaS products, education technology, youth leadership, ar
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=js,ts,html,css,sql,java,c,bash,php" alt="Programming and web languages"/>
+
+<img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/developer-toolkit.svg" width="100%" alt="Custom developer toolkit panel in navy, teal, sky blue and gold"/>
 
 </div>
 
@@ -112,6 +114,16 @@ I choose tools according to each project's needs and continue expanding my skill
 
 </div>
 
+## 3D contribution profile
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vince551/vince551/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution profile"/>
+
+</div>
+
+*This graphic is generated daily by GitHub Actions. It may take the first workflow run to appear.*
+
 ## Contribution snake
 
 <div align="center">
@@ -149,6 +161,6 @@ Have an idea, a project to collaborate on, or an interesting technical challenge
 
 **BUILD · LEARN · CREATE · IMPROVE**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B2C,50:0E7490,100:38BDF8&height=120&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B2C,50:0E7490,100:38BDF8&height=100&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
