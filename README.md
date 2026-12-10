@@ -93,9 +93,25 @@ I choose tools according to each project's needs and continue expanding my skill
 
 <div align="center">
 
-<a href="https://github.com/vince551?tab=achievements"><img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/github-achievements.svg" width="100%" alt="View my GitHub achievements and milestones"/></a>
+<a href="https://github.com/vince551?tab=achievements"><img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/github-achievements.svg" width="100%" alt="View my official GitHub achievements"/></a>
 
 </div>
+
+GitHub awards profile achievements automatically for qualifying activity. The graphic above links to my official achievements page; it is not a substitute for earned GitHub badges.
+
+## Developer milestones
+
+A record of projects and technical progress built through hands-on work:
+
+- **AMG Library** — developed a library management platform covering book circulation, member services and day-to-day library operations.
+- **Mctaba** — progressed a multi-tenant library management SaaS concept, with self-service library onboarding.
+- **Nexora** — built a workforce and employee management SaaS platform with organization workspaces, authentication, HR workflows and subscription functionality.
+- **Frost OS 26** — started an Android customization project exploring a distinctive native mobile experience.
+- **VINCE OS / AOSP** — began exploring Android Open Source Project foundations and operating-system development.
+- **Developer portfolio** — brought together web projects, experiments and technical work in a personal portfolio.
+- **Education and community technology** — worked on digital projects intended to support learning, participation and access.
+
+*These milestones describe project work and development progress; they are not GitHub-awarded badges or claims of commercial scale.*
 
 ## GitHub statistics
 
