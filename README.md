@@ -93,7 +93,7 @@ I choose tools according to each project's needs and continue expanding my skill
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=vince551&theme=onestar&no-frame=true&no-bg=true&margin-w=5" width="100%" alt="GitHub profile trophies"/>
+<a href="https://github.com/vince551?tab=achievements"><img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/github-achievements.svg" width="100%" alt="View my GitHub achievements and milestones"/></a>
 
 </div>
 
@@ -101,8 +101,8 @@ I choose tools according to each project's needs and continue expanding my skill
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vince551&show_icons=true&hide_border=true&bg_color=071B2C&title_color=38BDF8&text_color=E2E8F0&icon_color=00C2A8" height="170" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vince551&layout=compact&hide_border=true&bg_color=071B2C&title_color=38BDF8&text_color=E2E8F0" height="170" alt="Most used languages"/>
+<img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/github-stats.svg" height="170" alt="GitHub statistics"/>
+<img src="https://raw.githubusercontent.com/vince551/vince551/main/assets/top-languages.svg" height="170" alt="Most used languages"/>
 
 <br/><br/>
 
@@ -110,7 +110,7 @@ I choose tools according to each project's needs and continue expanding my skill
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vince551&bg_color=071B2C&color=E2E8F0&line=00C2A8&point=F5B942&area=true&title_color=38BDF8&hide_border=true" width="100%" alt="GitHub activity graph"/>
+The contribution history is also visualized in the 3D contribution profile below.
 
 </div>
 
