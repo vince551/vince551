@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Developer toolkit — web, backend, databases and platforms">
+  <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#071B2C"/><stop offset="1" stop-color="#0E3448"/></linearGradient><style>
+    text{font-family:Consolas,"Courier New",monospace}.head{font-size:17px;font-weight:bold;fill:#38BDF8}.label{font-size:13px;fill:#94A3B8}.item{font-size:19px;font-weight:bold;fill:#E2E8F0}.tag{font-size:12px;fill:#00C2A8}.line{stroke:#164E63;stroke-width:1}
+    .pulse{animation:pulse 2.8s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+  </style></defs>
+  <rect x="1" y="1" width="998" height="358" rx="16" fill="url(#panel)" stroke="#164E63"/>
+  <text x="28" y="36" class="head">VINCE / DEVELOPER TOOLKIT</text><text x="972" y="36" text-anchor="end" class="tag">[ SYSTEMS ONLINE ]</text>
+  <path d="M28 52H972" class="line"/>
+  <g transform="translate(28 82)"><text class="label" y="0">01 / FRONTEND</text><text class="item" y="37">JavaScript · TypeScript</text><text class="item" y="67">React · Vite · HTML · CSS</text><text class="tag" y="96">INTERFACES / COMPONENTS / UX</text></g>
+  <path d="M492 70V315" class="line"/>
+  <g transform="translate(530 82)"><text class="label" y="0">02 / BACKEND &amp; DATA</text><text class="item" y="37">Node.js · Express</text><text class="item" y="67">PostgreSQL · SQL · Prisma</text><text class="tag" y="96">APIs / AUTH / DATA MODELLING</text></g>
+  <path d="M28 210H972" class="line"/>
+  <g transform="translate(28 244)"><text class="label" y="0">03 / PLATFORMS &amp; WORKFLOW</text><text class="item" y="34">Firebase · Supabase · Linux</text><text class="item" y="64">GitHub · Vercel · Render</text></g>
+  <g transform="translate(530 244)"><text class="label" y="0">04 / EXPLORING</text><text class="item" y="34">Java · C · PHP · Bash</text><text class="tag" y="64">ANDROID / LARAVEL / SHELL</text></g>
+  <circle cx="950" cy="24" r="4" fill="#F5B942" class="pulse"/>
+</svg>
